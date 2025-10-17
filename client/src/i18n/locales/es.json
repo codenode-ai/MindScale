@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "dashboard": "Panel",
+    "traits": "Características",
+    "quizzes": "Cuestionarios",
+    "assessments": "Evaluaciones",
+    "companies": "Empresas Vinculadas",
+    "reports": "Informes",
+    "employees": "Empleados",
+    "catalog": "Catálogo",
+    "results": "Resultados",
+    "logout": "Salir"
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "export": "Exportar",
+    "import": "Importar",
+    "loading": "Cargando...",
+    "language": "Idioma",
+    "status": "Estado",
+    "actions": "Acciones"
+  },
+  "status": {
+    "pending": "Pendiente",
+    "in_progress": "En Progreso",
+    "completed": "Completado",
+    "expired": "Expirado"
+  },
+  "psychologist": {
+    "title": "Psicólogo",
+    "createTrait": "Crear Característica",
+    "createQuiz": "Crear Cuestionario",
+    "createAssessment": "Crear Evaluación",
+    "traitName": "Nombre de la Característica",
+    "description": "Descripción"
+  },
+  "company": {
+    "title": "Empresa",
+    "addEmployee": "Añadir Empleado",
+    "importEmployees": "Importar Empleados",
+    "assignAssessment": "Asignar Evaluación",
+    "employeeName": "Nombre del Empleado",
+    "position": "Cargo"
+  },
+  "employee": {
+    "welcome": "Bienvenido a la Evaluación",
+    "start": "Iniciar Evaluación",
+    "continue": "Continuar",
+    "submit": "Enviar Respuestas",
+    "thankYou": "¡Gracias por completar la evaluación!",
+    "yourResults": "Sus Resultados"
+  },
+  "auth": {
+    "login": "Iniciar Sesión",
+    "email": "Correo Electrónico",
+    "password": "Contraseña",
+    "selectRole": "Seleccione su Perfil"
+  }
+}

@@ -1,0 +1,16 @@
+run = "npm run dev"
+
+[lang]
+id = "nodejs"
+
+[build]
+command = "npm run build"
+
+[env]
+PORT = "3000"
+
+[run]
+command = "npm run start"
+
+[server]
+port = 3000

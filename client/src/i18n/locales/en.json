@@ -1,0 +1,65 @@
+{
+  "nav": {
+    "dashboard": "Dashboard",
+    "traits": "Traits",
+    "quizzes": "Quizzes",
+    "assessments": "Assessments",
+    "companies": "Linked Companies",
+    "reports": "Reports",
+    "employees": "Employees",
+    "catalog": "Catalog",
+    "results": "Results",
+    "logout": "Logout"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "filter": "Filter",
+    "export": "Export",
+    "import": "Import",
+    "loading": "Loading...",
+    "language": "Language",
+    "status": "Status",
+    "actions": "Actions"
+  },
+  "status": {
+    "pending": "Pending",
+    "in_progress": "In Progress",
+    "completed": "Completed",
+    "expired": "Expired"
+  },
+  "psychologist": {
+    "title": "Psychologist",
+    "createTrait": "Create Trait",
+    "createQuiz": "Create Quiz",
+    "createAssessment": "Create Assessment",
+    "traitName": "Trait Name",
+    "description": "Description"
+  },
+  "company": {
+    "title": "Company",
+    "addEmployee": "Add Employee",
+    "importEmployees": "Import Employees",
+    "assignAssessment": "Assign Assessment",
+    "employeeName": "Employee Name",
+    "position": "Position"
+  },
+  "employee": {
+    "welcome": "Welcome to Assessment",
+    "start": "Start Assessment",
+    "continue": "Continue",
+    "submit": "Submit Answers",
+    "thankYou": "Thank you for completing the assessment!",
+    "yourResults": "Your Results"
+  },
+  "auth": {
+    "login": "Login",
+    "email": "Email",
+    "password": "Password",
+    "selectRole": "Select your Role"
+  }
+}
